@@ -1,0 +1,4 @@
+target
+.env
+backend-dev.log
+backend-dev.err.log

@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0f12;
+  color: #f6f8fa;
+}
+
+.market-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}

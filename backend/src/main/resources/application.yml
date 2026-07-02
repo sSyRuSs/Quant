@@ -1,0 +1,22 @@
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: crypto-quant-dashboard
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+
+quant:
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000}
+  symbols: BTCUSDT,ETHUSDT,SOLUSDT
+  coinglass-api-key: ${COINGLASS_API_KEY:}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

@@ -1,0 +1,6 @@
+node_modules
+.next
+npm-debug.log
+.env
+frontend-dev.log
+frontend-dev.err.log

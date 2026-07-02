@@ -1,0 +1,9 @@
+{
+  "github.copilot.chat.mcp.servers": {
+    "serena": {
+      "command": "serena",
+      "args": ["start-mcp-server"],
+      "cwd": "d:\\Long\\linhtinh\\Quant"
+    }
+  }
+}
